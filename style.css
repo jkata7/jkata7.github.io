@@ -360,3 +360,59 @@ a:hover {
     width: min(100% - 30px, 1120px);
   }
 }
+/* ---------------- LIGHT INTRODUCTION PANELS ---------------- */
+
+.profile-grid,
+#about > .container,
+.two-column > div {
+  background: #eef6ff;
+  border-color: rgba(150, 190, 230, 0.55);
+  box-shadow: 0 14px 38px rgba(0, 0, 0, 0.16);
+}
+
+/* Headings inside light panels */
+
+.profile-grid h1,
+#about h2,
+.two-column h2 {
+  color: #101820;
+}
+
+/* Main text inside light panels */
+
+.profile-grid p,
+#about p,
+.two-column p {
+  color: #263746;
+}
+
+/* Secondary profile text */
+
+.profile-grid .academic-line {
+  color: #526575;
+}
+
+.profile-grid .affiliation {
+  color: #101820;
+}
+
+/* Links/buttons inside profile panel */
+
+.profile-grid .profile-links a {
+  color: #173b68;
+  border-color: rgba(23, 59, 104, 0.28);
+}
+
+.profile-grid .profile-links a:hover {
+  color: #0a3470;
+  background: rgba(50, 120, 200, 0.10);
+  border-color: #397ac2;
+}
+
+/* Photo placeholder on light background */
+
+.profile-grid .profile-photo {
+  background: #dceafa;
+  color: #526575;
+  border-color: rgba(80, 125, 175, 0.25);
+}
