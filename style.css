@@ -606,5 +606,21 @@ a:hover {
   }
 
 }
+/* PROFILE PHOTOGRAPH */
 
+.profile-grid .profile-photo {
+  padding: 0;
+  overflow: hidden;
+  min-height: 0;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+}
+
+.profile-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
 
