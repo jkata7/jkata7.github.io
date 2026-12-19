@@ -730,3 +730,60 @@ a:hover {
 }
 
 
+/* ==========================================
+   LEADERSHIP, MENTORING AND ACADEMIC SERVICE
+   ========================================== */
+
+.leadership-item {
+  margin-top: 24px;
+  padding: 22px 24px;
+  background: rgba(63, 130, 255, 0.035);
+  border: 1px solid rgba(120, 165, 235, 0.18);
+  border-left: 3px solid rgba(63, 130, 255, 0.65);
+  border-radius: 6px;
+}
+
+.leadership-item .award-heading h4 {
+  font-size: 1.15rem;
+}
+
+.leadership-item .award-institution {
+  color: #b8c2d1;
+  font-size: 0.95rem;
+  margin: 7px 0 16px;
+}
+
+.leadership-item p {
+  color: #d6deea;
+  line-height: 1.7;
+}
+
+.leadership-item ul {
+  padding-left: 22px;
+  margin: 14px 0;
+  color: #d6deea;
+}
+
+.leadership-item li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.leadership-item li::marker {
+  color: #a4c5ef;
+}
+
+@media (max-width: 800px) {
+
+  .leadership-item {
+    padding: 16px;
+  }
+
+  .leadership-item .award-heading h4 {
+    font-size: 1.05rem;
+  }
+
+}
+
+
+
