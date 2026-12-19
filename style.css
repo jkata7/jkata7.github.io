@@ -608,19 +608,43 @@ a:hover {
 }
 /* PROFILE PHOTOGRAPH */
 
+/* PROFILE PHOTOGRAPH */
+
+.profile-grid {
+  grid-template-columns: 440px minmax(0, 1fr);
+  gap: 44px;
+}
+
 .profile-grid .profile-photo {
+  width: 100%;
+  max-width: 440px;
+  min-width: 0;
+  min-height: 0;
   padding: 0;
   overflow: hidden;
-  min-height: 0;
   background: transparent;
   border: none;
   border-radius: 8px;
 }
 
-.profile-photo img {
+.profile-grid .profile-photo img {
   display: block;
   width: 100%;
+  max-width: 440px;
   height: auto;
   border-radius: 8px;
 }
 
+/* Mobile profile layout */
+
+@media (max-width: 800px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .profile-grid .profile-photo {
+    max-width: 340px;
+    margin: 0 auto;
+  }
+}
