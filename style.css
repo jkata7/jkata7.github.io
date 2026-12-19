@@ -880,3 +880,58 @@ a:hover {
 
 
 
+
+
+
+
+
+
+/* ==========================================
+   CURRICULUM VITAE
+   ========================================== */
+
+.cv-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.cv-button {
+  display: inline-block;
+  padding: 12px 22px;
+  background: #245fc5;
+  color: #ffffff;
+  border: 1px solid #3f82ff;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.cv-button:hover {
+  background: #3f82ff;
+  color: #ffffff;
+}
+
+.cv-download {
+  background: transparent;
+  color: #a4c5ef;
+}
+
+.cv-download:hover {
+  background: rgba(63, 130, 255, 0.15);
+  color: #ffffff;
+}
+
+#cv .cv-updated {
+  color: #b8c2d1;
+  font-size: 0.85rem;
+  margin-top: 18px;
+}
+
+
+
+
+
