@@ -648,3 +648,85 @@ a:hover {
     margin: 0 auto;
   }
 }
+
+
+
+/* ==========================================
+   HONORS, AWARDS AND FELLOWSHIPS
+   ========================================== */
+
+.award-category {
+  margin-top: 30px;
+}
+
+.award-category h3 {
+  color: #a4c5ef;
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(120, 165, 235, 0.25);
+}
+
+.award-item {
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(120, 165, 235, 0.15);
+}
+
+.award-item:last-child {
+  border-bottom: none;
+}
+
+.award-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 20px;
+}
+
+.award-heading h4 {
+  color: #f4f7fb;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.award-year {
+  color: #a4c5ef;
+  font-size: 0.95rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.award-item .award-institution {
+  color: #b8c2d1;
+  font-size: 0.95rem;
+  margin: 5px 0;
+}
+
+.award-item p {
+  color: #d6deea;
+  margin: 8px 0;
+}
+
+@media (max-width: 800px) {
+
+  .award-heading {
+    gap: 12px;
+  }
+
+  .award-heading h4 {
+    font-size: 1rem;
+  }
+
+  .award-year {
+    font-size: 0.85rem;
+  }
+
+  .award-category h3 {
+    font-size: 1.2rem;
+  }
+
+}
+
+
