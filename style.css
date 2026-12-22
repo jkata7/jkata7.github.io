@@ -934,4 +934,65 @@ a:hover {
 
 
 
+/* POSTER SIZE CORRECTION */
+
+#publications .poster-item {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  gap: 30px;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+#publications .poster-preview {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+#publications .poster-preview img {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  max-height: 440px;
+  object-fit: contain;
+  box-sizing: border-box;
+}
+
+#publications .poster-info {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+/* Mobile layout */
+
+@media (max-width: 800px) {
+  #publications .poster-item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  #publications .poster-preview {
+    margin: 0 auto;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
