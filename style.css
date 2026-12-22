@@ -1214,6 +1214,17 @@ a:hover {
 
 
 
+.footer-disclaimer a {
+  color: #94a3b8;
+  text-decoration: none;
+}
+
+.footer-disclaimer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+
 
 
 
