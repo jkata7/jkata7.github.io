@@ -1101,4 +1101,60 @@ a:hover {
 
 
 
+/* ==========================================
+   RESEARCH CONTRIBUTIONS AND RESULTS
+   ========================================== */
+
+.research-results {
+  margin: 22px 0;
+  padding: 16px 18px;
+  background: rgba(63, 130, 255, 0.045);
+  border-left: 3px solid rgba(63, 130, 255, 0.65);
+  border-radius: 5px;
+}
+
+#research .research-results h4 {
+  color: #a4c5ef;
+  font-size: 1rem;
+  margin: 0 0 12px;
+  padding: 0;
+  border: none;
+}
+
+.research-results ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.research-results li {
+  color: #d6deea;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  margin-bottom: 10px;
+}
+
+.research-results li:last-child {
+  margin-bottom: 0;
+}
+
+.research-results li::marker {
+  color: #a4c5ef;
+}
+
+.research-results strong {
+  color: #ffffff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
 
